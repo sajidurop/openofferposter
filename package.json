@@ -1,0 +1,17 @@
+{
+  "name": "openofferposter",
+  "version": "1.0.0",
+  "description": "OpenOfferPoster: Build an offer poster page plus caption, story text and DM broadcast. In simple words: enter your offer and download a poster page to share everywhere. Free open-source tool + 30-day plan ebook: growinsta.alltoolfree.site",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT",
+  "author": "Sajidur",
+  "homepage": "https://growinsta.alltoolfree.site",
+  "keywords": [
+    "offer poster maker",
+    "sale poster instagram",
+    "discount poster"
+  ]
+}
